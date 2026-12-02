@@ -80,7 +80,7 @@ Alexio — Alexandru-Ionuț Chiuță, kapcsolat: alexio@trom.tf
 
 ## Összefoglaló
 
-Az OUTPOST egyetlen fájlból álló, kizárólag böngészőben futó elérhetőségi monitor (szerver, fiók és telemetria nélkül). Egy friss telepítés semmivel nem veszi fel a kapcsolatot; csak az általad hozzáadott állomásokat vizsgálja (HEAD no-cors kérés plusz /favicon.ico). Opcionális, alapértelmezetten kikapcsolva: Cloudflare DNS-over-HTTPS lekérdezések és egy Google/Cloudflare canary. A „Contact” csak azt jelenti, hogy valami válaszolt; a HTTP-állapotkódokat nem tudja kiolvasni. Az állapot a localStorage-ban él; az importált fájlokat érvényesíti. MIT licenc.
+Az OUTPOST egyetlen fájlból álló, kizárólag böngészőben futó elérhetőségi monitor (szerver, fiók és telemetria nélkül). Egy friss telepítés semmivel nem veszi fel a kapcsolatot; csak az általad hozzáadott állomásokat vizsgálja (HEAD no-cors kérés plusz /favicon.ico). Opcionális, alapértelmezetten kikapcsolva: Cloudflare DNS-over-HTTPS lekérdezések és egy Google/Cloudflare canary. A „Contact” csak azt jelenti, hogy valami válaszolt; a HTTP-állapotkódokat nem tudja kiolvasni. Az állapot a localStorage-ban él; az importált fájlokat érvényesíti. Apache-2.0 licenc.
 
 ## Előzmények / Changelog
 
