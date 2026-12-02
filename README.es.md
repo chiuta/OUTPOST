@@ -72,7 +72,7 @@ Descarga `index.html` y ábrelo en el navegador. El archivo en sí no necesita i
 
 ## Licencia
 
-MIT, según la declaración del archivo; consulta `LICENSE`.
+Apache-2.0, según la declaración del archivo; consulta `LICENSE`.
 
 ## Autor
 
@@ -80,7 +80,7 @@ Alexio — Alexandru-Ionuț Chiuță, contacto: alexio@trom.tf
 
 ## Resumen
 
-OUTPOST es un monitor de accesibilidad de un solo archivo, solo en el navegador (sin servidor, sin cuenta, sin telemetría). Una instalación nueva no contacta con nada; solo sondea las estaciones que añades (solicitud HEAD no-cors más /favicon.ico). Opcionales, desactivados por defecto: consultas Cloudflare DNS-over-HTTPS y un canary Google/Cloudflare. «Contact» solo significa que algo respondió; no puede leer los códigos de estado HTTP. El estado reside en localStorage; los archivos importados se validan. Licencia MIT.
+OUTPOST es un monitor de accesibilidad de un solo archivo, solo en el navegador (sin servidor, sin cuenta, sin telemetría). Una instalación nueva no contacta con nada; solo sondea las estaciones que añades (solicitud HEAD no-cors más /favicon.ico). Opcionales, desactivados por defecto: consultas Cloudflare DNS-over-HTTPS y un canary Google/Cloudflare. «Contact» solo significa que algo respondió; no puede leer los códigos de estado HTTP. El estado reside en localStorage; los archivos importados se validan. Licencia Apache-2.0.
 
 ## Historial / Changelog
 

@@ -79,7 +79,7 @@ Download `index.html` and open it in the browser. The file itself does not need 
 
 ## License
 
-MIT, as declared in the file; see `LICENSE`.
+Apache-2.0, as declared in the file; see `LICENSE`.
 
 ## Author
 

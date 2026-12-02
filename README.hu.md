@@ -72,7 +72,7 @@ Töltsd le az `index.html` fájlt, és nyisd meg a böngészőben. Maga a fájl 
 
 ## Licenc
 
-MIT, a fájlban szereplő nyilatkozat szerint; lásd a `LICENSE` fájlt.
+Apache-2.0, a fájlban szereplő nyilatkozat szerint; lásd a `LICENSE` fájlt.
 
 ## Szerző
 

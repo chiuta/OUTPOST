@@ -72,7 +72,7 @@ Lade `index.html` herunter und öffne die Datei im Browser. Die Datei selbst bra
 
 ## Lizenz
 
-MIT, gemäß der Angabe in der Datei; siehe `LICENSE`.
+Apache-2.0, gemäß der Angabe in der Datei; siehe `LICENSE`.
 
 ## Autor
 
