@@ -2,6 +2,9 @@
 
 [English](README.md) · [Română](README.ro.md) · [Français](README.fr.md) · [Italiano](README.it.md) · **Español** · [Português](README.pt.md) · [Deutsch](README.de.md) · [Magyar](README.hu.md)
 
+<!-- p0-notice -->
+> **Límite:** OUTPOST solo monitoriza mientras esta pestaña permanece abierta; no se comprueba nada si se cierra o el dispositivo entra en suspensión. Las comprobaciones usan peticiones no-cors, así que no se puede leer el estado HTTP: un error del servidor (p. ej. 500) aún puede parecer «accesible». No sustituye a un monitor del lado del servidor como Uptime Kuma.
+
 **Versión:** 2.3.4 · **Última actualización:** 2026-11-30
 
 Idiomas de la interfaz: **Română, English, Français, Italiano, Español, Português (PT), Deutsch, Magyar**

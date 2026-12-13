@@ -2,6 +2,9 @@
 
 [English](README.md) · [Română](README.ro.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [Español](README.es.md) · [Português](README.pt.md) · **Deutsch** · [Magyar](README.hu.md)
 
+<!-- p0-notice -->
+> **Grenze:** OUTPOST überwacht nur, solange dieser Tab geöffnet bleibt; bei geschlossenem Tab oder schlafendem Gerät wird nichts geprüft. Die Prüfungen nutzen no-cors-Anfragen, der HTTP-Status ist daher nicht lesbar: Ein Serverfehler (z. B. 500) kann trotzdem als „erreichbar“ erscheinen. Es ersetzt keinen serverseitigen Monitor wie Uptime Kuma.
+
 **Version:** 2.3.4 · **Zuletzt aktualisiert:** 2026-11-30
 
 Oberflächensprachen: **Română, English, Français, Italiano, Español, Português (PT), Deutsch, Magyar**

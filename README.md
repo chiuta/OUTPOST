@@ -2,6 +2,9 @@
 
 **English** · [Română](README.ro.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [Español](README.es.md) · [Português](README.pt.md) · [Deutsch](README.de.md) · [Magyar](README.hu.md)
 
+<!-- p0-notice -->
+> **Limit:** OUTPOST monitors only while this tab stays open; nothing is checked when it is closed or the device sleeps. Checks use no-cors requests, so the HTTP status cannot be read: a server error (e.g. 500) can still look like "reachable". It is not a replacement for a server-side monitor such as Uptime Kuma.
+
 **Version:** 2.3.4 · **Last updated:** 2026-11-30
 
 **Status:** stable (checks tested only on a simulated network). **Offline:** the app and its log work offline; checking stations needs internet (optional: Cloudflare DNS-over-HTTPS and the Canary, off by default).

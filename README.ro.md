@@ -2,6 +2,9 @@
 
 [English](README.md) · **Română** · [Français](README.fr.md) · [Italiano](README.it.md) · [Español](README.es.md) · [Português](README.pt.md) · [Deutsch](README.de.md) · [Magyar](README.hu.md)
 
+<!-- p0-notice -->
+> **Limită:** OUTPOST monitorizează doar cât timp acest tab rămâne deschis; nu se verifică nimic când e închis sau când dispozitivul adoarme. Verificările folosesc cereri no-cors, deci statusul HTTP nu poate fi citit: o eroare de server (de ex. 500) poate arăta totuși ca „accesibil". Nu înlocuiește un monitor pe server precum Uptime Kuma.
+
 **Versiune:** 2.3.4 · **Ultima actualizare:** 2026-11-30
 
 **Stare:** stabil (verificările au fost testate doar pe o rețea simulată). **Offline:** aplicația și jurnalul funcționează offline; verificarea stațiilor cere internet (opțional: DNS-over-HTTPS Cloudflare și Canarul, dezactivate implicit).
