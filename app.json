@@ -40,8 +40,8 @@
     "outpost_state_v1",
     "outpost_watch_v1"
   ],
-  "sizeBytes": 1013175,
-  "sha256": "29334c1c38ad713bdabcfbd48651efcacc4c5da29b6d9ad3a12bff04eb903296",
+  "sizeBytes": 1013168,
+  "sha256": "bfc07c6262840b4c4ba1fa286de76b447a3c76b1b63a03a9b1d0e61238e5ce53",
   "csp": {
     "present": true,
     "directives": {
