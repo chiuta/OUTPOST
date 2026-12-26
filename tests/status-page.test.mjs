@@ -56,6 +56,8 @@ async function download(page, selector) {
   check('fără pageerror/CSP', errs.length === 0, errs);
 
   console.log('— pagina de stare publică');
+  // ceasul fals curge în timp real de la install: pe o mașină lentă procentele zilei curente (ex. 70,00%) derivă; îl fixăm la NOW pentru exporturi
+  await page.clock.setFixedTime(NOW);
   const pg = await download(page, '#publicPageBtn');
   check('nume cu dată', pg.name === 'outpost-status-30d-2026-10-14.html', pg.name);
   const html = pg.text;
