@@ -5,7 +5,7 @@
 <!-- p0-notice -->
 > **Limite:** OUTPOST ne surveille que tant que cet onglet reste ouvert ; rien n'est vérifié quand il est fermé ou que l'appareil est en veille. Les vérifications utilisent des requêtes no-cors : le statut HTTP n'est pas lisible et une erreur serveur (p. ex. 500) peut quand même sembler « joignable ». Ce n'est pas un remplaçant d'un moniteur côté serveur comme Uptime Kuma.
 
-**Version :** 2.3.4 · **Dernière mise à jour :** 2026-11-30
+**Version :** 2.4.0 · **Dernière mise à jour :** 2026-12-26
 
 Langues de l'interface : **Română, English, Français, Italiano, Español, Português (PT), Deutsch, Magyar**
 

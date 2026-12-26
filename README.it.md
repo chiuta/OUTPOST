@@ -5,7 +5,7 @@
 <!-- p0-notice -->
 > **Limite:** OUTPOST monitora solo finché questa scheda resta aperta; nulla viene controllato quando è chiusa o il dispositivo va in sospensione. I controlli usano richieste no-cors, quindi lo stato HTTP non è leggibile: un errore del server (es. 500) può comunque sembrare «raggiungibile». Non sostituisce un monitor lato server come Uptime Kuma.
 
-**Versione:** 2.3.4 · **Ultimo aggiornamento:** 2026-11-30
+**Versione:** 2.4.0 · **Ultimo aggiornamento:** 2026-12-26
 
 Lingue dell'interfaccia: **Română, English, Français, Italiano, Español, Português (PT), Deutsch, Magyar**
 

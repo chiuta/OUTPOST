@@ -5,7 +5,7 @@
 <!-- p0-notice -->
 > **Limite:** O OUTPOST só monitoriza enquanto este separador estiver aberto; nada é verificado quando é fechado ou o dispositivo entra em suspensão. As verificações usam pedidos no-cors, por isso o estado HTTP não pode ser lido: um erro do servidor (p. ex. 500) ainda pode parecer «acessível». Não substitui um monitor do lado do servidor como o Uptime Kuma.
 
-**Versão:** 2.3.4 · **Última atualização:** 2026-11-30
+**Versão:** 2.4.0 · **Última atualização:** 2026-12-26
 
 Idiomas da interface: **Română, English, Français, Italiano, Español, Português (PT), Deutsch, Magyar**
 
