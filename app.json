@@ -2,8 +2,8 @@
   "schema": 1,
   "slug": "outpost",
   "name": "OUTPOST — a listening post for your websites",
-  "version": "2.4.0",
-  "updated": "2026-12-26",
+  "version": "2.4.1",
+  "updated": "2026-12-27",
   "description": "OUTPOST: a single-file, browser-only reachability monitor for your own websites. Checks run in your browser, data stays in local storage, no telemetry.",
   "egress": [
     {
@@ -40,8 +40,8 @@
     "outpost_state_v1",
     "outpost_watch_v1"
   ],
-  "sizeBytes": 1018848,
-  "sha256": "0395f112f708c45378ba5fc059bb1eecf76c038d2df9c3229e7acc667b4c273c",
+  "sizeBytes": 1019607,
+  "sha256": "6252071b22cee0bbe32abc89a82d953617e38fd991851cb1586943753eb73d74",
   "csp": {
     "present": true,
     "directives": {
@@ -97,7 +97,7 @@
     ]
   },
   "kit": {
-    "version": "1.8.3",
+    "version": "1.8.4",
     "modules": [
       "core",
       "store",

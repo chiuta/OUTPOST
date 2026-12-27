@@ -5,7 +5,7 @@
 <!-- p0-notice -->
 > **Korlát:** Az OUTPOST csak addig figyel, amíg ez a lap nyitva marad; zárt lapnál vagy alvó eszköznél semmi sem kerül ellenőrzésre. Az ellenőrzések no-cors kéréseket használnak, így a HTTP-állapot nem olvasható: egy szerverhiba (pl. 500) is látszhat „elérhetőnek”. Nem helyettesíti a szerveroldali monitort, például az Uptime Kumát.
 
-**Verzió:** 2.4.0 · **Utolsó frissítés:** 2026-12-26
+**Verzió:** 2.4.1 · **Utolsó frissítés:** 2026-12-27
 
 A felület nyelvei: **Română, English, Français, Italiano, Español, Português (PT), Deutsch, Magyar**
 
